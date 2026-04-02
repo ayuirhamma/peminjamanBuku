@@ -263,8 +263,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
 
         @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50%       { transform: translateY(-8px); }
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
         }
 
         @media (max-width: 480px) {
@@ -351,18 +358,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <script>
         function togglePassword() {
             const input = document.getElementById('password');
-            const btn   = document.querySelector('.toggle-password');
+            const btn = document.querySelector('.toggle-password');
             if (input.type === 'password') {
-                input.type   = 'text';
+                input.type = 'text';
                 btn.textContent = '🙈';
-                btn.title    = 'Sembunyikan password';
+                btn.title = 'Sembunyikan password';
             } else {
-                input.type   = 'password';
+                input.type = 'password';
                 btn.textContent = '👁️';
-                btn.title    = 'Tampilkan password';
+                btn.title = 'Tampilkan password';
             }
         }
     </script>
 
 </body>
+
 </html>
